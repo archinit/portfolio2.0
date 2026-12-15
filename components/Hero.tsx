@@ -1,5 +1,5 @@
 export const Hero = () => {
     return <div className = "flex">
-        Hero
+        Hero updated
     </div>
 }
